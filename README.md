@@ -1,1 +1,22 @@
 # emanuelly.gallina
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Portfólio</title>
+    </head>
+    <body>
+        <h1>Isso é um título</h1>
+        <p>Isso é um parágrafo</p>
+        <img scr="html.png" alt="Logo do HTML 5">
+    </body>
+</html>
+ <meta charset="UTF-8">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ body {
+  background-color: blue;
+  color: green;
+  font-family: 'Comic Sans MS', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
